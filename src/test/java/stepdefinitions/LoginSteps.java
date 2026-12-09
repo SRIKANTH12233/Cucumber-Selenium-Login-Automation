@@ -53,6 +53,5 @@ public class LoginSteps {
             " Actual: " + actualResult
         );
 
-        DriverFactory.quitDriver();
     }
 }
